@@ -1,0 +1,3 @@
+This is the official documentation for PhantomTools, how it works, and the configuration for you to access.
+
+The plugin was originally created as the VideoCraftPlguin, but it was recreated in March 2015 as PhantomTools. It was discontinued due to the mental health problems that developed during the same year. In February 2019, I went though my old GitHub account and found the project's source code. I immediately noticed how outdated the plugin was, so I decided to continue the project.
